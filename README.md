@@ -1,16 +1,20 @@
-## Hi there 👋
+<p align="center">
+  <img src="./assets/banner.svg" alt="Amir Ghaemi | Computer Engineering Undergraduate | Game AI and Procedural Generation" width="100%">
+</p>
 
-<!--
-**Amirg03/Amirg03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h2 align="center">Research &amp; Technical Interests</h2>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="./assets/interests.svg" alt="Game AI: decision-making in games. Procedural Content Generation: runtime scenery and prop placement. NPC Behavior: enemy spawning and encounter design. Search and Planning: pathfinding and game tree search." width="100%">
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+I’m a computer engineering undergraduate at Shahid Beheshti University interested in how AI shapes gameplay. My projects explore procedural environments, enemy behavior, and how search and planning algorithms make decisions in games.
+
+## Selected Projects
+
+| Project | Focus |
+| --- | --- |
+| [**Procedural Arena**](https://github.com/Amirg03/SBU-AI-GameJam-Procedural-Arena) | I built the chunk-based scenery placement, distance-based object pooling, and enemy wave progression for a team Unity prototype. |
+| [**Search Algorithms in Games**](https://github.com/Amirg03/Searching-Algorithms-On-Simple-Game) | A grid-based game that visualizes BFS, DFS, and A* as they search around obstacles. |
