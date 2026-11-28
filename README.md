@@ -4,9 +4,16 @@
 
 <h2 align="center">Research &amp; Technical Interests</h2>
 
-<p align="center">
-  <img src="./assets/interests.svg" alt="Game AI: decision-making in games. Procedural Content Generation: runtime scenery and prop placement. NPC Behavior: enemy spawning and encounter design. Search and Planning: pathfinding and game tree search." width="100%">
-</p>
+<table width="100%">
+  <tr>
+    <td width="50%"><a href="#selected-projects"><img src="./assets/interests/game-ai.svg" alt="Game AI — browse selected projects" width="100%"></a></td>
+    <td width="50%"><a href="https://github.com/Amirg03/SBU-AI-GameJam-Procedural-Arena#algorithm"><img src="./assets/interests/procedural-generation.svg" alt="Procedural Content Generation — see the prop placement algorithm in Procedural Arena" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/Amirg03/SBU-AI-GameJam-Procedural-Arena#team-contributions"><img src="./assets/interests/npc-behavior.svg" alt="NPC Behavior — see enemy waves and NPC systems in Procedural Arena" width="100%"></a></td>
+    <td width="50%"><a href="https://github.com/Amirg03/Searching-Algorithms-On-Simple-Game"><img src="./assets/interests/search-planning.svg" alt="Search &amp; Planning — explore BFS, DFS, and A* in Search Algorithms in Games" width="100%"></a></td>
+  </tr>
+</table>
 
 ## About Me
 
