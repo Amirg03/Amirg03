@@ -17,4 +17,5 @@ I’m a computer engineering undergraduate at Shahid Beheshti University interes
 | Project | Focus |
 | --- | --- |
 | [**Procedural Arena**](https://github.com/Amirg03/SBU-AI-GameJam-Procedural-Arena) | I built the chunk-based scenery placement, distance-based object pooling, and enemy wave progression for a team Unity prototype. |
+| **Hand of the King AI** (private repository) | A two-player board game adaptation with Python AI agents that use minimax, alpha–beta pruning, and heuristic evaluation to choose moves. |
 | [**Search Algorithms in Games**](https://github.com/Amirg03/Searching-Algorithms-On-Simple-Game) | A grid-based game that visualizes BFS, DFS, and A* as they search around obstacles. |
