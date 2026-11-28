@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Amir Ghaemi | Computer Engineering Undergraduate | Game AI and Procedural Generation" width="100%">
+  <img src="./assets/profile-banner.svg" alt="Amir Ghaemi | Computer Engineering Undergraduate | Game Design, Game AI, and Procedural Generation" width="100%">
 </p>
 
 <h2 align="center">Research &amp; Technical Interests</h2>
